@@ -1,4 +1,4 @@
-* **ASTRA** - Flight Computer Hardware
+* **ASTRA** - Custom Designed Flight Computer Hardware
 * **CAD** - **C**omputer **A**ided **D**esign
 * **CFD** - **C**omputational **F**luid **D**ynamics Simulation
 * **GNC** - Guidance Navigation Control
