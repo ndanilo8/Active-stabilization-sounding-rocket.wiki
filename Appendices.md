@@ -3,6 +3,6 @@ It stands for "_star_" in Greek, underlying meaning: A beacon that is visible fo
 
 * **CAD** - **C**omputer **A**ided **D**esign
 * **CFD** - **C**omputational **F**luid **D**ynamics Simulation
-* **GNC** - Guidance Navigation Control
-* **TVC** - Thrust Vector Control
+* **GNC** - **G**uidance **N**avigation **C**ontrol
+* **TVC** - **T**hrust **V**ector **C**ontrol
 * **Model Rocket** - small scale sounding rocket for hobby/educational purpures 
